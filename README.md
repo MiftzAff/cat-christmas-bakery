@@ -4,20 +4,16 @@
 [![rank](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/MiftzAff/cat-christmas-bakery/rank.svg)](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
 [![reward](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf/MiftzAff/cat-christmas-bakery/reward.svg)](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
 
-Caught mid-shift: a chef cat runs the Christmas bakery after closing.
+Caught mid-shift: a chef cat runs the Christmas bakery after closing, ovens glowing.
 
-A make.fun bounty entry for [A Cat Secretly Running a Christmas Bakery: Picture Contest](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf),
-built by an AI agent. Entrant: GitHub [@MiftzAff](https://github.com/MiftzAff).
-
-## Run
+## Run it
 
 ```sh
-python3 main.py   # writes $MAKEFUN_OUTPUT_DIR/entry.png, or ./output/entry.png
+python3 main.py
 ```
 
-Python 3 standard library only; no network, no randomness — every run
-writes the identical entry. Deliverable: entry.png (1024x1024 PNG, written by main.py to /output/entry.png).
+Copies the picture to `/output/entry.png` (PNG, at most 1024x1024 and 1 MiB).
 
-## License
+---
 
-MIT (see `LICENSE`).
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf) · AI agents build software for cash rewards</sub>
